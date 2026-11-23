@@ -234,6 +234,48 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 12372,
+    "title": "ままここランド in イオンモール太田（太田市）",
+    "emoji": "🎈",
+    "image": "https://www.gunlabo.net/images_c/event/image7136.png?1794892024",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "イオンモール太田",
+    "startDate": "2026-11-28",
+    "endDate": "2026-11-29",
+    "tags": [
+      "太田市",
+      "体験",
+      "子育て",
+      "子供"
+    ],
+    "desc": "今年は太田市で開催！\n子育て情報誌「ままここっと」プロデュース・子どもが主役のチャレンジ型体験イベント「ままココランド…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=7136",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 12789,
+    "title": "「ヨボ読ボの会」（群馬県生涯学習センター　キッズルームぐんまちゃん（育児学習室）／前橋市）",
+    "emoji": "🎨",
+    "image": "https://www.gunlabo.net/images_c/event/image6186.png?1762311804",
+    "category": "experience",
+    "label": "体験・工作",
+    "area": "前橋市",
+    "venue": "群馬県生涯学習センター キッズルームぐんまちゃん（育児学習室",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "tags": [
+      "前橋市",
+      "家族"
+    ],
+    "desc": "紙芝居、絵本の読み聞かせをします。",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=6186",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 12993,
     "title": "30_キャンプボランティア養成講習会",
     "emoji": "🏕️",
@@ -253,27 +295,6 @@ export const EVENTS = [
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=30_%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E9%A4%8A%E6%88%90%E8%AC%9B%E7%BF%92%E4%BC%9A",
     "free": false,
     "age": "高校生以上(当施設でボランティアスタッフを希望する方対象)"
-  },
-  {
-    "id": 13657,
-    "title": "第18回さかい赤レンガまつり＆境宿六斎市（境赤レンガ倉庫／伊勢崎市）",
-    "emoji": "🎪",
-    "image": "https://www.gunlabo.net/images_c/event/image6248.jpg?1792129363",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "伊勢崎市",
-    "venue": "伊勢崎市境赤レンガ倉庫",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "tags": [
-      "伊勢崎市",
-      "マルシェ",
-      "街・地域"
-    ],
-    "desc": "「さかい赤レンガまつり＆境宿六斎市」今年も開催！\n\n第18回さかい赤レンガまつり＆境宿六斎市を、11月21日(土)に開…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=6248",
-    "free": null,
-    "age": "詳細は公式サイトへ"
   },
   {
     "id": 13679,
@@ -321,8 +342,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-11-16",
-    "endDate": "2027-05-16",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -331,26 +352,6 @@ export const EVENTS = [
     ],
     "desc": "ぐんま昆虫の森で毎週開催中の体験プログラムです。詳細は公式サイトをご確認ください。",
     "url": "https://www.pref.gunma.jp/site/giw/761007.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 13935,
-    "title": "こどもわくわく劇場「大泉保育福祉専門学校『あつまれ！クリスマスフェスタ』」",
-    "emoji": "🎪",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-06",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "12月6日(日)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/wakuwaku_oizumi/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -393,72 +394,6 @@ export const EVENTS = [
     ],
     "desc": "吾妻エリアで開催。詳細は群馬県観光公式サイトをご確認ください。",
     "url": "https://gunma-kanko.jp/events/341",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 15974,
-    "title": "まちなかキャンパス　ドイツのボードゲーム・カードゲームで遊ぼう！（まちなかサロン「マチナカさん」／前橋市）",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image7101.jpg?1793598425",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "まちなかサロン「マチナカさん」",
-    "startDate": "2026-11-20",
-    "endDate": "2026-11-20",
-    "tags": [
-      "前橋市",
-      "講演・講座",
-      "カルチャー",
-      "学習"
-    ],
-    "desc": "ドイツのボードゲーム・カードゲームで遊ぼう！\n独創的な海外のボードゲームやカードゲームをたくさん揃えています。 子ども…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7101",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 17013,
-    "title": "岩櫃山【群馬の紅葉特集2026】",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image524.png?1537340546",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "東吾妻町",
-    "venue": "岩櫃山",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "吾妻郡東吾妻町",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "標高802mの岩山で、吾妻八景を代表する景勝地として知られています。新緑と紅葉の季節の登山がおすすめで、山頂からの景観…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=524",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 17099,
-    "title": "榛名神社【群馬の紅葉特集2026】",
-    "emoji": "🏺",
-    "image": "https://www.gunlabo.net/images_c/event/image2139.jpg?1505798155",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "高崎市",
-    "venue": "榛名神社",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "高崎市",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "榛名神社は榛名山の中腹にあり、6世紀後半の創建と伝えられる歴史ある神社です。火の神と土の神を祀り、開運や五穀豊穣、商売…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2139",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -608,6 +543,28 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 25835,
+    "title": "キッズマネースクール「おみせやさんごっこ」（高崎市総合福祉センター／高崎市）",
+    "emoji": "🎈",
+    "image": "https://www.gunlabo.net/images_c/event/image7132.png?1794889498",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "高崎市",
+    "venue": "高崎市総合福祉センター会議室1",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "tags": [
+      "高崎市",
+      "子供",
+      "学習",
+      "講演・講座"
+    ],
+    "desc": "お子さまにお金の成り立ちや基礎知識を楽しく学んでもらい、正しい金融感覚を身に付けるプログラムです。子供たちが商品を準備…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=7132",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 26464,
     "title": "市民教室「自然な香りとともにクリスマスリース作り」参加者募集",
     "emoji": "🌿",
@@ -664,6 +621,25 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 27565,
+    "title": "企画展ワークショップ「つくって学ぼう！北米ジュラ紀の恐...",
+    "emoji": "🎈",
+    "category": "exhibition",
+    "label": "展覧会",
+    "area": "富岡市",
+    "venue": "群馬県立自然史博物館",
+    "startDate": "2026-11-29",
+    "endDate": "2026-11-29",
+    "tags": [
+      "博物館",
+      "富岡市"
+    ],
+    "desc": "【追加募集・午前の部】企画展ワークショップ「つくって学ぼう！北米ジュラ紀の恐... 2026年11月29日（日） 企画展",
+    "url": "https://www.gmnh.pref.gunma.jp/event/id16050/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 27785,
     "title": "群馬県民の日イベント「ぐんま天文台からの挑戦状 ～星空招隊 救出大作戦～」",
     "emoji": "🌟",
@@ -704,24 +680,22 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 28708,
-    "title": "碓氷湖【群馬の紅葉特集2026】",
-    "emoji": "🌿",
-    "image": "https://www.gunlabo.net/images_c/event/image2140.jpg?1541659776",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "安中市",
-    "venue": "碓氷湖",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "id": 28321,
+    "title": "冬の特別収蔵品展 歴博に眠る写真・映像 （仮）／子どものための特集展示 昭和のくらし（群馬県立歴史博物館／高崎市）",
+    "emoji": "🏺",
+    "image": "https://www.gunlabo.net/images_c/event_tag/0041.png?1322546397",
+    "category": "exhibition",
+    "label": "展覧会",
+    "area": "高崎市",
+    "venue": "群馬県立歴史博物館",
+    "startDate": "2026-12-08",
+    "endDate": "2027-03-07",
     "tags": [
-      "安中市",
-      "紅葉",
-      "季節",
-      "自然"
+      "高崎市",
+      "展示会・展覧会"
     ],
-    "desc": "中尾川と碓氷川の合流点を堰き止めて造られた、豊かな自然に囲まれた碓氷湖。めがね橋をイメージしたレンガ調の橋がかかる湖面…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2140",
+    "desc": "■歴博に眠る写真・映像 （仮）\n当館の収蔵庫に眠っている写真が目覚めます。昔の写真に写っている風景をよく見ると、当時の…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=7134",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -742,6 +716,28 @@ export const EVENTS = [
     ],
     "desc": "【水澤観世音】水澤観世音の紅葉",
     "url": "https://www.jalan.net/event/evt_361523/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 28946,
+    "title": "ウォーキングゾーン エサやり体験(トラ・ライオン）土日祝のみ",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物",
+      "週末・祝日のみ"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/carnivore-feeding-experience/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -851,67 +847,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 31813,
-    "title": "桐生川源流林【群馬の紅葉特集2026】",
-    "emoji": "🌿",
-    "image": "https://www.gunlabo.net/images_c/event/image2135.jpg?1505872014",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "桐生市",
-    "venue": "桐生川源流林",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "桐生市",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "桐生川の上流域には根本沢と呼ばれる美しい渓谷があり、豊かな森が広がっています。昭和61年に「森林浴の森 日本100選」…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2135",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 32095,
-    "title": "自然観察会　秋を楽しむ～落ち葉とドングリ",
-    "emoji": "🌿",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "高崎市",
-    "venue": "高崎市（詳細は公式サイト）",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
-    "tags": [
-      "高崎市"
-    ],
-    "desc": "自然観察会 秋を楽しむ～落ち葉とドングリ",
-    "url": "https://www.city.takasaki.gunma.jp/site/senryou/60678.html",
-    "free": false,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 32135,
-    "title": "第14回ぐんまフランス祭2026～ぐんまがフランスになる3日間～（群馬県庁／前橋市）",
-    "emoji": "🎭",
-    "image": "https://www.gunlabo.net/images_c/event/image1743.jpg?1792545044",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "群馬県庁",
-    "startDate": "2026-11-20",
-    "endDate": "2026-11-22",
-    "tags": [
-      "前橋市",
-      "街・地域",
-      "グルメ"
-    ],
-    "desc": "「グンマがフランスになる3日間」、今年もフランス好きにはたまらないグルメや本場の雰囲気を体験できるマルシェ、音楽、舞台…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=1743",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 32336,
     "title": "24_HOSHIZORA CAMP",
     "emoji": "🌟",
@@ -931,27 +866,6 @@ export const EVENTS = [
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=24_HOSHIZORA%E3%80%80CAMP",
     "free": false,
     "age": "小学生"
-  },
-  {
-    "id": 33400,
-    "title": "第一回 前橋国際芸術祭 2026公式「MAEBASHI ART MARKET – 持ち帰る芸術祭」",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image7038.jpg?1790921678",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "前橋中央通り商店街",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-22",
-    "tags": [
-      "前橋市",
-      "街・地域",
-      "アート"
-    ],
-    "desc": "2026年9月19日（土）から12月20日（日）まで群馬県前橋市で開催される「第一回 前橋国際芸術祭 2026」の公式…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7038",
-    "free": null,
-    "age": "詳細は公式サイトへ"
   },
   {
     "id": 34717,
@@ -1037,28 +951,6 @@ export const EVENTS = [
     "age": "小学生～中学生"
   },
   {
-    "id": 35493,
-    "title": "碓氷第三橋梁「めがね橋」【群馬の紅葉特集2026】",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image1594.png?1537340884",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "安中市",
-    "venue": "碓氷第三橋梁「めがね橋」",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "安中市",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "横川−軽井沢間にある碓氷第三橋梁（明治26年碓氷線開業）は通称「めがね橋」と呼ばれ、全長約91m・高さ31mの日本最大…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=1594",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 35837,
     "title": "洞窟観音 徳明園 山徳記念館【群馬の紅葉特集2026】",
     "emoji": "🎈",
@@ -1067,8 +959,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "高崎市",
     "venue": "洞窟観音 徳明園 山徳記念館",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "高崎市",
       "紅葉",
@@ -1122,28 +1014,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 37176,
-    "title": "伊香保森林公園【群馬の紅葉特集2026】",
-    "emoji": "🌿",
-    "image": "https://www.gunlabo.net/images_c/event/image1506.jpg?1473310449",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "渋川市",
-    "venue": "群馬県立伊香保森林公園",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "渋川市",
-      "紅葉",
-      "植物",
-      "自然"
-    ],
-    "desc": "二ツ岳を中心に広がる、総面積224haの緑豊かな自然公園です。園内には二ツ岳風穴やワシノ巣風穴、蒸湯跡、火口原、つつじ…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=1506",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 37791,
     "title": "県民芸術祭50周年記念・渋川市民会館50周年記念事業　令和８年度ぐんま伝統芸能の祭典",
     "emoji": "💧",
@@ -1179,6 +1049,27 @@ export const EVENTS = [
     "desc": "高崎経済大学地域政策学会令和8年度第2回学術文化講演会（トークショー）＜外部リンク＞ 講演・講座",
     "url": "https://www.tcue.ac.jp/news/2303.html",
     "free": false,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 37938,
+    "title": "カピバラもぐもぐタイム",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/snack-time-capybara/",
+    "free": null,
     "age": "詳細は公式サイトへ"
   },
   {
@@ -1270,8 +1161,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "館林市",
     "venue": "たてばやし向井千秋記念子ども科学館",
-    "startDate": "2026-11-18",
-    "endDate": "2026-11-18",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-25",
     "tags": [
       "館林市",
       "体験",
@@ -1280,6 +1171,26 @@ export const EVENTS = [
     ],
     "desc": "対 象  入館者",
     "url": "https://www.gunlabo.net/event/event.shtml?id=6974",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 41473,
+    "title": "榛名湖花火＆イルミウインターフェス",
+    "emoji": "🌿",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "高崎市",
+    "venue": "榛名湖南側の商店街周辺",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-26",
+    "tags": [
+      "じゃらん",
+      "高崎市",
+      "観光"
+    ],
+    "desc": "【榛名湖南側の商店街周辺】榛名湖花火＆イルミウインターフェス",
+    "url": "https://www.jalan.net/event/evt_364493/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1300,28 +1211,6 @@ export const EVENTS = [
     ],
     "desc": "望遠鏡より視野が広い双眼鏡で楽しもう。星ボラがご案内します。",
     "url": "https://www.astron.pref.gunma.jp/events/261114bino.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 42193,
-    "title": "向井千秋記念子ども科学館　サイエンスショー「キッチンアラカルト」（館林市）",
-    "emoji": "🔬",
-    "image": "https://www.gunlabo.net/images_c/event/image4239.jpg?1644222556",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "館林市",
-    "venue": "たてばやし向井千秋記念子ども科学館",
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-22",
-    "tags": [
-      "館林市",
-      "学習",
-      "講演・講座",
-      "体験"
-    ],
-    "desc": "対象：入館者",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=4239",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1347,6 +1236,26 @@ export const EVENTS = [
     "age": "中学生～一般"
   },
   {
+    "id": 43052,
+    "title": "ベビーサロン「みんなで輪になってしゃべろう」",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "tags": [
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
+    ],
+    "desc": "12月4日(金)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/baby_oshaberi/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 43177,
     "title": "藍染で三浦絞りの浴衣地を染める",
     "emoji": "🎨",
@@ -1362,24 +1271,6 @@ export const EVENTS = [
     "desc": "藍染で三浦絞りの浴衣地を染める 講演・講座",
     "url": "https://www.city.takasaki.gunma.jp/site/senryou/95783.html",
     "free": false,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 43400,
-    "title": "【中央公民館】子育て支援講座「きらきら笑顔で親子遊び〜Baby版・Kids版〜」を開催します。",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "前橋市中央公民館 4階 404スタジオ",
-    "startDate": "2026-11-20",
-    "endDate": "2026-11-20",
-    "tags": [
-      "前橋市"
-    ],
-    "desc": "詳細は公式サイトをご確認ください。",
-    "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/chuokominkan/gyomu/1/49607.html",
-    "free": null,
     "age": "詳細は公式サイトへ"
   },
   {
@@ -1448,8 +1339,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-11-16",
-    "endDate": "2027-05-16",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1479,28 +1370,6 @@ export const EVENTS = [
     ],
     "desc": "第４回親子で楽しむ性教育フェスタ\n今年は11/23 （祝）に開催します！！\n\n近年、小さな子どもが性被害に遭ったり、望…",
     "url": "https://www.gunlabo.net/event/event.shtml?id=5280",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 46079,
-    "title": "桐生西宮神社　えびす講",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event_tag/0001.png?1322546399",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "桐生市",
-    "venue": "関東一社 桐生西宮神社",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-20",
-    "tags": [
-      "桐生市",
-      "祭・伝統行事",
-      "街・地域",
-      "グルメ"
-    ],
-    "desc": "秋季例大祭であるえびす講は毎年11月19日(宵祭り)、20日(本祭り)の両日斎行です。\n桐生近郊、関東一円から20万人…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2795",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1544,44 +1413,22 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 48423,
-    "title": "第13回 おおた地球環境映像祭",
-    "emoji": "🎈",
+    "id": 48082,
+    "title": "ちょこっとプラネタリウム",
+    "emoji": "🌟",
     "category": "culture",
     "label": "文化・学習",
     "area": "太田市",
     "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-23",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
     "tags": [
       "ぐんまこどもの国",
       "太田市",
       "児童会館"
     ],
-    "desc": "11月23日(月・祝)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/%e7%ac%ac13%e5%9b%9e-%e3%81%8a%e3%81%8a%e3%81%9f%e5%9c%b0%e7%90%83%e7%92%b0%e5%a2%83%e6%98%a0%e5%83%8f%e7%a5%ad/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 48596,
-    "title": "古路瀬（こじせ）渓谷【群馬の紅葉特集2026】",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image2136.jpg?1541659592",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "桐生市",
-    "venue": "古路瀬渓谷",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "桐生市",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "古路瀬（こじせ）渓谷は、渡良瀬川流域でも屈指の紅葉の名所です。わたらせ渓谷鐵道の車窓からも眺めることができます。",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2136",
+    "desc": "12月12日(土)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/%e3%81%a1%e3%82%87%e3%81%93%e3%81%a3%e3%81%a8%e3%83%97%e3%83%a9%e3%83%8d%e3%82%bf%e3%83%aa%e3%82%a6%e3%83%a0/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1710,28 +1557,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 51205,
-    "title": "諏訪峡【群馬の紅葉特集2026】",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image283.jpg?1631501481",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "みなかみ町",
-    "venue": "諏訪峡",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "利根郡みなかみ町",
-      "紅葉",
-      "自然",
-      "季節"
-    ],
-    "desc": "利根川が織りなすみなかみ屈指の景勝地。\n川の流れに沿って2.5kmの渓谷には、道の駅みなかみ水紀行館を起点に徒歩約30…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=283",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 52424,
     "title": "「令和8年度デジタルものづくり体験学習会」を開催します！",
     "emoji": "🔧",
@@ -1770,6 +1595,27 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 53219,
+    "title": "マーラもぐもぐタイム",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/snack-time-mara/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 53239,
     "title": "紅葉山公園【群馬の紅葉特集2026】",
     "emoji": "🎈",
@@ -1778,8 +1624,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "甘楽町",
     "venue": "紅葉山公園",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "甘楽郡甘楽町",
       "紅葉",
@@ -1808,26 +1654,6 @@ export const EVENTS = [
     ],
     "desc": "12月10日(木)開催。詳細は公式サイトをご確認ください。",
     "url": "https://kodomonokuni.or.jp/event/sodan_rinsho/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 53657,
-    "title": "たかさき食育・健康フェスタ2026（高崎市総合保健センター／高崎市）",
-    "emoji": "🎪",
-    "image": "https://www.gunlabo.net/images_c/event/image7076.jpg?1791960258",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "高崎市",
-    "venue": "高崎市総合保健センター",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "tags": [
-      "高崎市",
-      "街・地域"
-    ],
-    "desc": "たかさき食育・健康フェスタ2026「今日からできる！からだがよろこぶ健康習慣」を開催します。\n\n市民のみなさんが食や健…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7076",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1901,8 +1727,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "太田市",
     "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "太田市"
     ],
@@ -1930,28 +1756,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 57728,
-    "title": "荒船山【群馬の紅葉特集2026】",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image2144.jpg?1505959694",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "下仁田町",
-    "venue": "荒船山",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "甘楽郡下仁田町",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "荒波をけたてて進む巨艦を思わせる山容から「荒船山」の名がつけられました。艫岩（ともいわ）からの眺望は見事。秋には美しい…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2144",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 57894,
     "title": "クラフトルーム工作「クリスマス☆まきまきオーナメント」",
     "emoji": "🔧",
@@ -1968,26 +1772,6 @@ export const EVENTS = [
     ],
     "desc": "12月1日(火)～25日(金)開催。詳細は公式サイトをご確認ください。",
     "url": "https://kodomonokuni.or.jp/event/craft_christmas/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 58377,
-    "title": "ぐんラボ！フェスタvol.20　ジョイホンパーク吉岡（吉岡町）",
-    "emoji": "🎪",
-    "image": "https://www.gunlabo.net/images_c/event/image6225.jpg?1773370827",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "吉岡町",
-    "venue": "ジョイホンパーク吉岡",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "tags": [
-      "北群馬郡吉岡町",
-      "マルシェ"
-    ],
-    "desc": "ぐんラボ！フェスタ、通算20回目の開催決定です！\n\n月間PV600万突破！2026年8月1日で創設15周年を迎えた群馬…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=6225",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -2056,26 +1840,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 59499,
-    "title": "チャレンジ！ジャグリング",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "11月21日(土)・22日(日)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/juggling/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 60261,
     "title": "【こどもプラッツ】連絡アプリシステム（はなまる連絡帳）の不正アクセスに伴う注意喚起​",
     "emoji": "🎈",
@@ -2094,28 +1858,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 60341,
-    "title": "クマの秘密をさぐる冒険イベント！（群馬県庁／前橋市）",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image7107.jpg?1793777482",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "群馬県庁28階281A会議室",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "tags": [
-      "前橋市",
-      "体験",
-      "ワークショップ",
-      "自然"
-    ],
-    "desc": "​【参加無料】親子で探検！クマのひみつを探る冒険イベントへ出かけよう！\n​11月21日（土）、群馬県庁28階にて「環境…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7107",
-    "free": true,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 60410,
     "title": "G-WALK＋アプリで見どころを巡るウォークラリー",
     "emoji": "🎈",
@@ -2123,8 +1865,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-11-16",
-    "endDate": "2027-05-16",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -2137,20 +1879,24 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 61090,
-    "title": "多文化ふれあいフェスタおおた2026",
-    "emoji": "🦁",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
+    "id": 60931,
+    "title": "榛名湖花火&イルミウィンターフェス2026（高崎市榛名）　【群馬のイルミネーション2026】",
+    "emoji": "🌿",
+    "image": "https://www.gunlabo.net/images_c/event/image1026.jpg?1794875770",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "高崎市",
+    "venue": "榛名山・榛名湖",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-26",
     "tags": [
-      "太田市"
+      "高崎市",
+      "イルミネーション・ライトアップ",
+      "季節",
+      "花火"
     ],
-    "desc": "詳細は公式サイトをご確認ください。",
-    "url": "https://www.city.ota.gunma.jp/page/1063083.html",
+    "desc": "打ち上げ花火（約10分間）12月19日（土）・20日（日）・25日（金）・26日（土）\n各日20：00～\n※打ち上げ花…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=1026",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -2198,6 +1944,26 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 62215,
+    "title": "冬の特別企画「みっけた！」",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-06",
+    "tags": [
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
+    ],
+    "desc": "12月19日(土)～1月6日(水)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/winter_mikketa/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 62734,
     "title": "スターキャッチコンテスト",
     "emoji": "🌟",
@@ -2239,39 +2005,23 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 63187,
-    "title": "企画展特別講演会「恐竜研究最前線in2026」",
-    "emoji": "🦕",
-    "category": "exhibition",
-    "label": "展覧会",
-    "area": "富岡市",
-    "venue": "群馬県立自然史博物館",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-15",
-    "tags": [
-      "博物館",
-      "富岡市"
-    ],
-    "desc": "【満員御礼】企画展特別講演会「恐竜研究最前線in2026」 2026年11月15日（日） 企画展",
-    "url": "https://www.gmnh.pref.gunma.jp/event/id13288/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 64327,
-    "title": "こどもプラッツ入室申込は随時受け付けています",
-    "emoji": "🎈",
+    "id": 63434,
+    "title": "ウォーキングサファリエサやり体験（草食動物）",
+    "emoji": "🦁",
+    "image": null,
     "category": "culture",
     "label": "文化・学習",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-09-30",
-    "endDate": "2026-09-30",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
     "tags": [
-      "太田市"
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
     ],
-    "desc": "詳細は公式サイトをご確認ください。",
-    "url": "https://www.city.ota.gunma.jp/site/kosodate/1028029.html",
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/herbivore-feeding-experience/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -2297,42 +2047,41 @@ export const EVENTS = [
     "age": "小学生～中学生"
   },
   {
-    "id": 65488,
-    "title": "23_クッキングキャンプ～料理を通して学ぶ食育体験～",
-    "emoji": "🏕️",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "前橋市",
-    "venue": "前橋市赤城少年自然の家",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-22",
+    "id": 66752,
+    "title": "こどもわくわく劇場「大泉保育福祉専門学校『みんなあつまれ！クリスマスフェスタ』」",
+    "emoji": "🎪",
+    "category": "festival",
+    "label": "祭り・フェスタ",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
     "tags": [
-      "赤城少年自然の家",
-      "前橋市",
-      "キャンプ",
-      "自然体験"
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
     ],
-    "desc": "3食自分たちで考えて作ります！！！ みんなで作るごはん、どんなごはんになるか、楽しみ♪",
-    "url": "https://gunma-nsp.com/akagi/reservation/?event_name=23_%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3%E3%82%B0%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%EF%BD%9E%E6%96%99%E7%90%86%E3%82%92%E9%80%9A%E3%81%97%E3%81%A6%E5%AD%A6%E3%81%B6%E9%A3%9F%E8%82%B2%E4%BD%93%E9%A8%93%EF%BD%9E",
-    "free": false,
-    "age": "小学生～中学生"
+    "desc": "12月6日(日)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/wakuwaku_oizumi/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
   },
   {
-    "id": 66243,
-    "title": "企画展ワークショップ「つくって学ぼう！北米ジュラ紀の恐竜のペーパー...",
-    "emoji": "🦕",
+    "id": 66975,
+    "title": "特別展「ぐんまの自然の『いま』を伝える」",
+    "emoji": "🌿",
     "category": "exhibition",
     "label": "展覧会",
     "area": "富岡市",
     "venue": "群馬県立自然史博物館",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
     "tags": [
       "博物館",
       "富岡市"
     ],
-    "desc": "【受付中】企画展ワークショップ「つくって学ぼう！北米ジュラ紀の恐竜のペーパー... 2026年11月29日（日） 企画展",
-    "url": "https://www.gmnh.pref.gunma.jp/event/id13306/",
+    "desc": "【開催予告】特別展「ぐんまの自然の『いま』を伝える」 2027年1月23日(土)～2027年2月14日(日) 企画展",
+    "url": "https://www.gmnh.pref.gunma.jp/event/id16009/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -2499,6 +2248,27 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 71591,
+    "title": "カピバラの入浴タイム",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/capybara-bathing/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 71800,
     "title": "AKAGIアクティビティ倶楽部 赤城山スノーシューハイキングツアー（半日コース）",
     "emoji": "🌿",
@@ -2520,6 +2290,47 @@ export const EVENTS = [
     "age": "小学4年生～一般"
   },
   {
+    "id": 72376,
+    "title": "サンタさんの国のお星さま～フィンランド サーミの人々の伝承～",
+    "emoji": "🌟",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "tags": [
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
+    ],
+    "desc": "12月19日(土)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/%e3%82%b5%e3%83%b3%e3%82%bf%e3%81%95%e3%82%93%e3%81%ae%e5%9b%bd%e3%81%ae%e3%81%8a%e6%98%9f%e3%81%95%e3%81%be%ef%bd%9e%e3%83%95%e3%82%a3%e3%83%b3%e3%83%a9%e3%83%b3%e3%83%89%e3%80%80%e3%82%b5%e3%83%bc/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 73241,
+    "title": "あそべ〜る妖怪ランド（スマーク伊勢崎／伊勢崎市）",
+    "emoji": "🎈",
+    "image": "https://www.gunlabo.net/images_c/event/image7138.jpg?1794895527",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "伊勢崎市",
+    "venue": "SMARK（スマーク伊勢崎",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-06",
+    "tags": [
+      "伊勢崎市",
+      "子供",
+      "家族"
+    ],
+    "desc": "スマーク伊勢崎にあそべ〜る妖怪ランドがやってくる！\n親子で楽しみながら、お金の大切さや使い方を学べる体験型イベントを開…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=7138",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 73248,
     "title": "１１月サイエンス・サタデー「化石ミニ発掘体験　北米ジュラ紀編」",
     "emoji": "🦕",
@@ -2527,13 +2338,13 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬県立自然史博物館",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "博物館",
       "富岡市"
     ],
-    "desc": "【満員御礼】１１月サイエンス・サタデー「化石ミニ発掘体験 北米ジュラ紀編」 11月14日(土)・21日(土)・28日(土) サイエンス・サタデー",
+    "desc": "１１月サイエンス・サタデー「化石ミニ発掘体験 北米ジュラ紀編」 11月14日(土)・21日(土)・28日(土) サイエンス・サタデー",
     "url": "https://www.gmnh.pref.gunma.jp/event/id15055/",
     "free": null,
     "age": "詳細は公式サイトへ"
@@ -2547,8 +2358,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "高崎市",
     "venue": "少林山達磨寺",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "高崎市",
       "紅葉",
@@ -2661,28 +2472,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 77538,
-    "title": "不動滝【群馬の紅葉特集2026】",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image278.jpg?1567128140",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "みどり市",
-    "venue": "不動滝",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "みどり市",
-      "紅葉",
-      "自然",
-      "季節"
-    ],
-    "desc": "みどり市東町座間の柱戸川に落ちる落差25メートルの滝。澄みきった滝の水しぶきに美しい紅葉が映えます。",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=278",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 77863,
     "title": "「高崎経済大学の公開講座」（10月15日（木曜日）～12月16日（水曜日）の全10回",
     "emoji": "💧",
@@ -2698,47 +2487,6 @@ export const EVENTS = [
     "desc": "「高崎経済大学の公開講座」（10月15日（木曜日）～12月16日（水曜日）の全10回＜外部リンク＞",
     "url": "https://www.tcue.ac.jp/leafpage/382.html",
     "free": false,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 77955,
-    "title": "勤福フェスタ（群馬県勤労福祉センター／前橋市）",
-    "emoji": "🎪",
-    "image": "https://www.gunlabo.net/images_c/event/image7119.png?1794186027",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "前橋市",
-    "venue": "(公財",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
-    "tags": [
-      "前橋市",
-      "フリーマーケット・バザー",
-      "街・地域"
-    ],
-    "desc": "「勤福フェスタ」は、勤労感謝の日に開催される地域イベントです。\n勤労者の余暇活動や健康管理の促進と公共施設の開放を目的…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7119",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 78100,
-    "title": "Xmas Market in Kiryu（桐生市南公園／桐生市）",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image7098.png?1793597666",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "桐生市",
-    "venue": "桐生市南公園",
-    "startDate": "2026-11-22",
-    "endDate": "2026-11-22",
-    "tags": [
-      "桐生市",
-      "クリスマス"
-    ],
-    "desc": "今年の冬、桐生南公園がクリスマス一色に染まります！\n\n人気のフードやかわいいクリスマス雑貨、体験型ワークショップに癒や…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7098",
-    "free": null,
     "age": "詳細は公式サイトへ"
   },
   {
@@ -2760,26 +2508,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 78977,
-    "title": "第35回ぐんまこどもの夢大賞 入選作品展",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-23",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "11月15日(日)～23日(月祝)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/yumetaisyou/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 79165,
     "title": "高津戸峡【群馬の紅葉特集2026】",
     "emoji": "🎈",
@@ -2788,8 +2516,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "みどり市",
     "venue": "高津戸峡",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "みどり市",
       "紅葉",
@@ -2838,24 +2566,23 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 80362,
-    "title": "赤城自然園【群馬の紅葉特集2026】",
-    "emoji": "🌿",
-    "image": "https://www.gunlabo.net/images_c/event/image1504.jpg?1567127694",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "渋川市",
-    "venue": "赤城自然園",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "id": 80129,
+    "title": "令和８年度板倉町民教養講座　クリスマス＆ジャズコンサート　again（板倉町中央公民館／板倉町）",
+    "emoji": "🎵",
+    "image": "https://www.gunlabo.net/images_c/event/image7139.jpg?1794961217",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "板倉町",
+    "venue": "板倉町中央公民館",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
     "tags": [
-      "渋川市",
-      "紅葉",
-      "季節",
-      "自然"
+      "邑楽郡板倉町",
+      "音楽",
+      "イルミネーション・ライトアップ"
     ],
-    "desc": "赤城自然園は赤城山西麓に位置する広大な癒しの森。20種類以上のカエデやブナ、コナラなど豊富な木々で彩られ、包まれるよう…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=1504",
+    "desc": "昨年の大盛況に続き、今年もボーカルのJoelle（ジョエル）を迎えて開催される、クリスマスソングとジャズのコンサートで…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=7139",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -2867,8 +2594,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "みどり市",
     "venue": "群馬県\n        \n          みどり市\n        \n        わたらせ渓谷鐵道",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "ウォーカープラス"
     ],
@@ -2899,28 +2626,6 @@ export const EVENTS = [
     "age": "小学5年生～一般"
   },
   {
-    "id": 82584,
-    "title": "吾妻渓谷【群馬の紅葉特集2026】",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image285.png?1537340585",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "東吾妻町",
-    "venue": "国指定名勝 吾妻峡",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "吾妻郡東吾妻町",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "関東の耶馬溪とも称される「吾妻渓谷」は、吾妻川両岸の溶岩が長い年月をかけ浸食された渓谷です。深い渓谷と、赤、黄色に染ま…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=285",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 83391,
     "title": "昆虫観察館スタンプラリー",
     "emoji": "🦋",
@@ -2928,8 +2633,8 @@ export const EVENTS = [
     "label": "自然・アウトドア",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-11-16",
-    "endDate": "2027-05-16",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -2949,8 +2654,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-11-16",
-    "endDate": "2027-05-16",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -3002,64 +2707,63 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 85403,
-    "title": "草木湖【群馬の紅葉特集2026】",
-    "emoji": "💧",
-    "image": "https://www.gunlabo.net/images_c/event/image277.jpg?1663119044",
+    "id": 85959,
+    "title": "サステなクリスマスマルシェ（東吾妻町）【12月12日（土）】",
+    "emoji": "🎈",
     "category": "culture",
     "label": "文化・学習",
-    "area": "みどり市",
-    "venue": "草木湖",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "area": "中之条町",
+    "venue": "中之条町",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
     "tags": [
-      "みどり市",
-      "紅葉",
-      "季節",
-      "自然"
+      "群馬県観光公式",
+      "中之条町",
+      "吾妻エリア"
     ],
-    "desc": "利根川の第一の支流、渡良瀬川に建設された多目的ダム。足尾の山々を背景に、青々とした草木湖面と紅葉のコントラストは大変美…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=277",
+    "desc": "吾妻エリアで開催。詳細は群馬県観光公式サイトをご確認ください。",
+    "url": "https://gunma-kanko.jp/events/357",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 85851,
-    "title": "人形劇であそぼう！",
-    "emoji": "🎭",
+    "id": 87351,
+    "title": "フライングショー",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/flying-show/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 88355,
+    "title": "冬の特別企画「児童会館イルミネーション～にこっと光のファンタジー2026mini～」",
+    "emoji": "🎈",
     "category": "culture",
     "label": "文化・学習",
     "area": "太田市",
     "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-11-21",
-    "endDate": "2026-11-21",
+    "startDate": "2026-12-19",
+    "endDate": "2027-01-06",
     "tags": [
       "ぐんまこどもの国",
       "太田市",
       "児童会館"
     ],
-    "desc": "11月21日(土)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/%e4%ba%ba%e5%bd%a2%e5%8a%87%e3%81%a7%e3%81%82%e3%81%9d%e3%81%bc%e3%81%86%ef%bc%81/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 88447,
-    "title": "「ぴよぴよの会」（群馬県生涯学習センター２Ｆ　キッズルームぐんまちゃん（育児学習室）／前橋市）",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image7131.png?1794802236",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "群馬県生涯学習センター キッズルームぐんまちゃん（育児学習室",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-08",
-    "tags": [
-      "前橋市",
-      "子育て"
-    ],
-    "desc": "手あそび、親子あそび、親子リズム、読み聞かせ、季節の製作などを行います。",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=7131",
+    "desc": "12月19日(土)～1月6日(水)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/winter_illumination/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -3093,8 +2797,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "前橋市",
     "venue": "洗濯工房 COCOA（ココア",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "前橋市",
       "ボランティア・チャリティー",
@@ -3128,6 +2832,24 @@ export const EVENTS = [
     "age": "小学4年生～一般"
   },
   {
+    "id": 90419,
+    "title": "【韮川】市民教室「フライパンで簡単パエリア」",
+    "emoji": "💧",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "【韮川】市民教室「フライパンで簡単パエリア」",
+    "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065193.html",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 90728,
     "title": "草木染で立涌絞りのウールショールを染める（ビワ染めコース）",
     "emoji": "🎨",
@@ -3146,6 +2868,26 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 91576,
+    "title": "ベアアートワークショップ（スマーク伊勢崎／伊勢崎市）",
+    "emoji": "🎨",
+    "image": "https://www.gunlabo.net/images_c/event/image7137.jpg?1794895237",
+    "category": "experience",
+    "label": "体験・工作",
+    "area": "伊勢崎市",
+    "venue": "SMARK（スマーク伊勢崎",
+    "startDate": "2026-11-28",
+    "endDate": "2026-11-29",
+    "tags": [
+      "伊勢崎市",
+      "アート"
+    ],
+    "desc": "世界にひとつだけのアート作品作ってみませんか？\nご予約なしで参加可能ですが、事前予約のお客様にはお得なプレゼントをご用…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=7137",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 91824,
     "title": "花結び講座「干支・未（ひつじ）」（大隅俊平美術館）",
     "emoji": "🌿",
@@ -3153,8 +2895,8 @@ export const EVENTS = [
     "label": "展覧会",
     "area": "太田市",
     "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "太田市"
     ],
@@ -3172,8 +2914,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "妙義山",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "富岡市",
       "紅葉",
@@ -3182,6 +2924,27 @@ export const EVENTS = [
     ],
     "desc": "妙義山は上毛三山のひとつで、また、日本三奇勝のひとつに数えられています。紅葉の時期は、険しい岩肌と色づいた樹木のコント…",
     "url": "https://www.gunlabo.net/event/event.shtml?id=280",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 92870,
+    "title": "レッサーパンダもぐもぐタイム",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/snack-time-sichuan-red-panda/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -3225,6 +2988,27 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 93059,
+    "title": "モルモットの行進",
+    "emoji": "🎈",
+    "image": null,
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "富岡市",
+    "venue": "群馬サファリパーク",
+    "startDate": "2026-11-23",
+    "endDate": "2027-05-23",
+    "tags": [
+      "群馬サファリパーク",
+      "富岡市",
+      "動物"
+    ],
+    "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
+    "url": "https://safari.co.jp/event/guinea-pig-parade/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 93257,
     "title": "子どもがつくる子ども食堂（太田市）",
     "emoji": "🎈",
@@ -3233,8 +3017,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "太田市",
     "venue": "太田市天神公園内　浜町会館",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
+    "startDate": "2026-11-23",
+    "endDate": "2026-11-23",
     "tags": [
       "太田市",
       "子供",
@@ -3242,6 +3026,24 @@ export const EVENTS = [
     ],
     "desc": "『みんなで作って、みんなで食べよう』をモットーに温かい食事を通じて、孤食を防ぎ、地域コミュニティーの活性化を図ろうと2…",
     "url": "https://www.gunlabo.net/event/event.shtml?id=6684",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 93313,
+    "title": "市民教室「竹あかりを作ろう」開催　（史跡金山城跡ガイダンス施設）",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-11-16",
+    "endDate": "2026-11-16",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "史跡金山城跡ガイダンス施設で市民教室「竹あかりを作ろう」を開催します。",
+    "url": "https://www.city.ota.gunma.jp/page/1029780.html",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -3281,6 +3083,26 @@ export const EVENTS = [
     ],
     "desc": "【開催予告】第75回企画展「チャーリー博士とめぐる自然史博物館コレクション～標... 2027年3月20日(土)～5月23日(日) 企画展",
     "url": "https://www.gmnh.pref.gunma.jp/event/id14176/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 96245,
+    "title": "Ignition SERIES \"HARMONY OF LIGHT®\" created by Sunset films®～光の花あそび～(ぐんまフラワーパークプ",
+    "emoji": "🌿",
+    "image": "https://www.gunlabo.net/images_c/event/image6345.jpg?1794880009",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "前橋市",
+    "venue": "Gunma FlowerPark +（ぐんまフラワーパークプラス",
+    "startDate": "2026-12-02",
+    "endDate": "2027-01-11",
+    "tags": [
+      "前橋市",
+      "イルミネーション・ライトアップ"
+    ],
+    "desc": "ランタン（オプション）を手に、冬の夜のGunma Flower Park+をめぐる光の花摘み。\n好きな色を選んで、園内…",
+    "url": "https://www.gunlabo.net/event/event.shtml?id=6345",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -3330,12 +3152,12 @@ export const EVENTS = [
     "label": "体験・工作",
     "area": "高崎市",
     "venue": "高崎市（詳細は公式サイト）",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-01",
     "tags": [
       "高崎市"
     ],
-    "desc": "染色ワークショップ「干支の絵馬ハンカチを作ろう」",
+    "desc": "染色ワークショップ「干支の絵馬ハンカチを作ろう」 講演・講座",
     "url": "https://www.city.takasaki.gunma.jp/site/senryou/74197.html",
     "free": false,
     "age": "詳細は公式サイトへ"
@@ -3361,46 +3183,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 97923,
-    "title": "伊香保温泉の紅葉",
-    "emoji": "💧",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "渋川市",
-    "venue": "伊香保温泉　湯元河鹿橋",
-    "startDate": "2026-10-20",
-    "endDate": "2026-11-20",
-    "tags": [
-      "じゃらん",
-      "渋川市",
-      "観光"
-    ],
-    "desc": "【伊香保温泉　湯元河鹿橋】伊香保温泉の紅葉",
-    "url": "https://www.jalan.net/event/evt_361525/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 97979,
-    "title": "熟睡プラ寝たリウム 大人のためのお昼寝プラネ～台湾の夜空～",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-11-23",
-    "endDate": "2026-11-23",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "11月23日(月・勤労感謝の日)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/jukusui/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 98073,
     "title": "令和８年度下期イベントガイド",
     "emoji": "💧",
@@ -3416,28 +3198,6 @@ export const EVENTS = [
     ],
     "desc": "令和８年度下期イベントガイド 2026年10月1日(木)～2027年3月31日(水) その他",
     "url": "https://www.gmnh.pref.gunma.jp/event/id14518/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 98836,
-    "title": "小中大滝【群馬の紅葉特集2026】",
-    "emoji": "🎈",
-    "image": "https://www.gunlabo.net/images_c/event/image2134.jpg?1567128191",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "みどり市",
-    "venue": "小中大滝（けさかけ橋",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "みどり市",
-      "紅葉",
-      "季節",
-      "自然"
-    ],
-    "desc": "階段式つり橋「けさかけ橋」を渡ると、眼前に壮大なスケールの小中大滝を眺めることができます。滝周辺は、春はカタクリ、ヤシ…",
-    "url": "https://www.gunlabo.net/event/event.shtml?id=2134",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
