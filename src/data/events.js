@@ -154,24 +154,6 @@ export const EVENTS = [
     "image": "https://github.com/user-attachments/assets/3eb7cca9-44a3-4c16-aa89-2da2f107cdb0"
   },
   {
-    "id": 10898,
-    "title": "【12月12日開催】冬のこどもフェスティバル おはなし会",
-    "emoji": "🎈",
-    "category": "festival",
-    "label": "祭り・フェスタ",
-    "area": "前橋市",
-    "venue": "前橋市（詳細は公式サイト）",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-12",
-    "tags": [
-      "前橋市"
-    ],
-    "desc": "詳細は公式サイトをご確認ください。",
-    "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/maebashishiritsutoshokan/oshirase/library_event/21772.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 12321,
     "title": "ゴールデンウィークイベント“昼から星見る最大級の贅沢”",
     "emoji": "🌟",
@@ -278,8 +260,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -313,22 +295,42 @@ export const EVENTS = [
     "age": "年少～一般"
   },
   {
-    "id": 25260,
-    "title": "星空観察 こどもの国スターフレンド －ふたご座流星群－",
-    "emoji": "🌟",
-    "category": "nature",
-    "label": "自然・アウトドア",
+    "id": 18789,
+    "title": "クラフトパラダイス",
+    "emoji": "🎈",
+    "category": "experience",
+    "label": "体験・工作",
     "area": "太田市",
     "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-12",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
     "tags": [
       "ぐんまこどもの国",
       "太田市",
       "児童会館"
     ],
-    "desc": "12月12日(土)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/starfriend/",
+    "desc": "1月16日(土)～開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/craft_paradise/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 21982,
+    "title": "チャレンジクラフト「オリジナルまが玉をつくろう」",
+    "emoji": "🎈",
+    "category": "experience",
+    "label": "体験・工作",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-30",
+    "tags": [
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
+    ],
+    "desc": "1月30日(土)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/craft_magatama/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -419,8 +421,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -487,6 +489,24 @@ export const EVENTS = [
     ],
     "desc": "【少林山達磨寺】少林山七草大祭だるま市",
     "url": "https://www.jalan.net/event/evt_364477/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 32241,
+    "title": "食事で子どもの成長を応援",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "詳細は公式サイトをご確認ください。",
+    "url": "https://www.city.ota.gunma.jp/page/1054449.html",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -599,8 +619,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -693,26 +713,6 @@ export const EVENTS = [
     "age": "中学生～一般"
   },
   {
-    "id": 43052,
-    "title": "ベビーサロン「みんなで輪になってしゃべろう」",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-11",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "12月11日(金)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/baby_oshaberi/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 43177,
     "title": "藍染で三浦絞りの浴衣地を染める",
     "emoji": "🎨",
@@ -776,8 +776,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -829,26 +829,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 48082,
-    "title": "ちょこっとプラネタリウム",
-    "emoji": "🌟",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-12",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "12月12日(土)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/%e3%81%a1%e3%82%87%e3%81%93%e3%81%a3%e3%81%a8%e3%83%97%e3%83%a9%e3%83%8d%e3%82%bf%e3%83%aa%e3%82%a6%e3%83%a0/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 52424,
     "title": "「令和8年度デジタルものづくり体験学習会」を開催します！",
     "emoji": "🔧",
@@ -856,8 +836,8 @@ export const EVENTS = [
     "label": "体験・工作",
     "area": "太田市",
     "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
     "tags": [
       "太田市"
     ],
@@ -875,8 +855,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -895,14 +875,14 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "太田市",
     "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-10",
+    "startDate": "2027-02-18",
+    "endDate": "2027-02-18",
     "tags": [
       "ぐんまこどもの国",
       "太田市",
       "児童会館"
     ],
-    "desc": "12月10日(木)開催。詳細は公式サイトをご確認ください。",
+    "desc": "2月18日(木)開催。詳細は公式サイトをご確認ください。",
     "url": "https://kodomonokuni.or.jp/event/sodan_rinsho/",
     "free": null,
     "age": "詳細は公式サイトへ"
@@ -988,6 +968,42 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 58889,
+    "title": "【韮川】市民教室「やさしいピラティス教室」",
+    "emoji": "💧",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "【韮川】市民教室「やさしいピラティス教室」",
+    "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065667.html",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 59955,
+    "title": "【韮川】市民教室「実用ボールペン字講座」",
+    "emoji": "💧",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "【韮川】市民教室「実用ボールペン字講座」",
+    "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065674.html",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 60261,
     "title": "【こどもプラッツ】連絡アプリシステム（はなまる連絡帳）の不正アクセスに伴う注意喚起​",
     "emoji": "🎈",
@@ -1013,8 +1029,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1023,26 +1039,6 @@ export const EVENTS = [
     ],
     "desc": "ぐんま昆虫の森で毎日開催中の体験プログラムです。詳細は公式サイトをご確認ください。",
     "url": "https://www.pref.gunma.jp/site/giw/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 61899,
-    "title": "星夜のマルシェ（キーテクノロジーぐんま天文台）",
-    "emoji": "🌟",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "中之条町",
-    "venue": "中之条町",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-12",
-    "tags": [
-      "群馬県観光公式",
-      "中之条町",
-      "吾妻エリア"
-    ],
-    "desc": "吾妻エリアで開催。詳細は群馬県観光公式サイトをご確認ください。",
-    "url": "https://gunma-kanko.jp/events/360",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1095,8 +1091,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1168,6 +1164,26 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 67707,
+    "title": "クラフトルーム工作「ふわっふわオーナメント」",
+    "emoji": "🔧",
+    "category": "experience",
+    "label": "体験・工作",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2026-12-26",
+    "endDate": "2027-01-11",
+    "tags": [
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
+    ],
+    "desc": "12月26日(土)～1月11日(月・祝)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/craft_fuwafuwa/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 70630,
     "title": "【城南公民館】「もしも」に備える防災講座",
     "emoji": "🎈",
@@ -1184,27 +1200,6 @@ export const EVENTS = [
     "url": "https://www.city.maebashi.gunma.jp/soshiki/shimin/jounan/gyomu/1/51611.html",
     "free": null,
     "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 70772,
-    "title": "25_クリスマスキャンプ",
-    "emoji": "🏕️",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "前橋市",
-    "venue": "前橋市赤城少年自然の家",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-13",
-    "tags": [
-      "赤城少年自然の家",
-      "前橋市",
-      "キャンプ",
-      "自然体験"
-    ],
-    "desc": "みんな大好きクリスマス♡ パーティーや行事食をみんなで楽しもう！",
-    "url": "https://gunma-nsp.com/akagi/reservation/?event_name=25_%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97",
-    "free": false,
-    "age": "小学生"
   },
   {
     "id": 71097,
@@ -1235,8 +1230,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1389,8 +1384,8 @@ export const EVENTS = [
     "label": "自然・アウトドア",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1410,8 +1405,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1420,25 +1415,6 @@ export const EVENTS = [
     ],
     "desc": "ぐんま昆虫の森で毎日開催中の体験プログラムです。詳細は公式サイトをご確認ください。",
     "url": "https://www.pref.gunma.jp/site/giw/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 83668,
-    "title": "開館30周年記念企画展「北米ジュラ紀の恐竜たち」",
-    "emoji": "🦕",
-    "category": "exhibition",
-    "label": "展覧会",
-    "area": "富岡市",
-    "venue": "群馬県立自然史博物館",
-    "startDate": "2026-09-19",
-    "endDate": "2026-09-19",
-    "tags": [
-      "博物館",
-      "富岡市"
-    ],
-    "desc": "【開催中】開館30周年記念企画展「北米ジュラ紀の恐竜たち」 【後期展示】2026年9月19日(土)～12月6日(日) 企画展",
-    "url": "https://www.gmnh.pref.gunma.jp/event/id11471/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1483,65 +1459,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 85851,
-    "title": "人形劇であそぼう！",
-    "emoji": "🎭",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2027-02-27",
-    "endDate": "2027-02-27",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "2月27日(土)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/%e4%ba%ba%e5%bd%a2%e5%8a%87%e3%81%a7%e3%81%82%e3%81%9d%e3%81%bc%e3%81%86%ef%bc%81/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 85959,
-    "title": "サステなクリスマスマルシェ（東吾妻町）【12月12日（土）】",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "中之条町",
-    "venue": "中之条町",
-    "startDate": "2026-12-12",
-    "endDate": "2026-12-12",
-    "tags": [
-      "群馬県観光公式",
-      "中之条町",
-      "吾妻エリア"
-    ],
-    "desc": "吾妻エリアで開催。詳細は群馬県観光公式サイトをご確認ください。",
-    "url": "https://gunma-kanko.jp/events/357",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 86716,
-    "title": "少林山達磨寺の紅葉",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "高崎市",
-    "venue": "群馬県\n        \n          高崎市\n        \n        少林山達磨寺",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
-    "tags": [
-      "ウォーカープラス",
-      "入場無料"
-    ],
-    "desc": "【群馬県\n        \n          高崎市\n        \n        少林山達磨寺】少林山達磨寺の紅葉",
-    "url": "https://www.walkerplus.com/event/ar0310e12650/",
-    "free": true,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 87351,
     "title": "フライングショー",
     "emoji": "🎈",
@@ -1550,8 +1467,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1631,13 +1548,33 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "太田市",
     "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-07",
+    "startDate": "2026-12-14",
+    "endDate": "2026-12-14",
     "tags": [
       "太田市"
     ],
     "desc": "【韮川】市民教室「フライパンで簡単パエリア」 学び・体験",
     "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065193.html",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 91389,
+    "title": "伝統芸能にふれよう「新春ししまい公演」",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2027-01-10",
+    "endDate": "2027-01-10",
+    "tags": [
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
+    ],
+    "desc": "1月10日(日)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/shishimai/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -1650,8 +1587,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1671,8 +1608,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-07",
-    "endDate": "2027-06-07",
+    "startDate": "2026-12-14",
+    "endDate": "2027-06-14",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1680,24 +1617,6 @@ export const EVENTS = [
     ],
     "desc": "群馬サファリパークで毎日開催中のショー・体験イベントです。詳細は公式サイトをご確認ください。",
     "url": "https://safari.co.jp/event/guinea-pig-parade/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 93313,
-    "title": "市民教室「竹あかりを作ろう」開催　（史跡金山城跡ガイダンス施設）",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-11-16",
-    "endDate": "2026-11-16",
-    "tags": [
-      "太田市"
-    ],
-    "desc": "史跡金山城跡ガイダンス施設で市民教室「竹あかりを作ろう」を開催します。",
-    "url": "https://www.city.ota.gunma.jp/page/1029780.html",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
