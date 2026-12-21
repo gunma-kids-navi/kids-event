@@ -189,10 +189,48 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "ボランティアスタッフのみんなで、必要な知識や技術を身につけましょう！ たくさんの仲間がいますよ♪皆様の参加、心よりお待ちしております。",
+    "desc": "キャンプスタッフには興味があるけど、なかなか一歩踏み出せない・・・という方はいませんか？ 実際にキャンプスタッフとして応募する前に、ボランティア講習会を受けてみませんか？ キャンプスタッフの心得、火起こしや野外炊事について、子どもたちとの接",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=30_%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E3%83%9C%E3%83%A9%E3%83%B3%E3%83%86%E3%82%A3%E3%82%A2%E9%A4%8A%E6%88%90%E8%AC%9B%E7%BF%92%E4%BC%9A",
     "free": false,
     "age": "高校生以上(当施設でボランティアスタッフを希望する方対象)"
+  },
+  {
+    "id": 13323,
+    "title": "安政遠足（侍マラソン大会）",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "安中市",
+    "venue": "武家長屋（スタート）　※ゴール地はコースにより異なる",
+    "startDate": "2027-05-09",
+    "endDate": "2027-05-09",
+    "tags": [
+      "じゃらん",
+      "安中市",
+      "観光"
+    ],
+    "desc": "【武家長屋（スタート）　※ゴール地はコースにより異なる】安政遠足（侍マラソン大会）",
+    "url": "https://www.jalan.net/event/evt_366495/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 13384,
+    "title": "100万人のクラシックライブ　ぐんまこどもの国児童会館（令和9年1月23日）",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "100万人のクラシックライブ",
+    "url": "https://www.city.ota.gunma.jp/page/1066919.html",
+    "free": null,
+    "age": "詳細は公式サイトへ"
   },
   {
     "id": 13620,
@@ -260,8 +298,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -277,8 +315,8 @@ export const EVENTS = [
     "id": 17768,
     "title": "28_冬のファミリーキャンプ",
     "emoji": "🏕️",
-    "category": "nature",
-    "label": "自然・アウトドア",
+    "category": "experience",
+    "label": "体験・工作",
     "area": "前橋市",
     "venue": "前橋市赤城少年自然の家",
     "startDate": "2027-01-23",
@@ -289,7 +327,7 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "赤城山の冬を満喫しながらご家族で素敵な思い出を作りませんか？ 冬ならではの活動や身体も心もあったまるプログラムをご用意しております♡",
+    "desc": "赤城山の冬を満喫しながらご家族で素敵な思い出をつくりませんか？ 雪だるま作りやソリ遊び、ネイチャークラフトなど雪の赤城山ならではの体験ができます。 日常ではなかなか経験のできない、たくさんのふわふわの雪で遊びましょう！ 他にも冷えたからだを",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=28_%E5%86%AC%E3%81%AE%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97",
     "free": false,
     "age": "年少～一般"
@@ -331,24 +369,6 @@ export const EVENTS = [
     ],
     "desc": "1月30日(土)開催。詳細は公式サイトをご確認ください。",
     "url": "https://kodomonokuni.or.jp/event/craft_magatama/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 26464,
-    "title": "市民教室「自然な香りとともにクリスマスリース作り」参加者募集",
-    "emoji": "🌿",
-    "category": "nature",
-    "label": "自然・アウトドア",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-10-29",
-    "endDate": "2026-10-29",
-    "tags": [
-      "太田市"
-    ],
-    "desc": "詳細は公式サイトをご確認ください。",
-    "url": "https://www.city.ota.gunma.jp/page/1014908.html",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -413,6 +433,24 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
+    "id": 28422,
+    "title": "穂積市長の「一日民生児童委員」",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "詳細は公式サイトをご確認ください。",
+    "url": "https://www.city.ota.gunma.jp/page/1067229.html",
+    "free": null,
+    "age": "詳細は公式サイトへ"
+  },
+  {
     "id": 28946,
     "title": "ウォーキングゾーン エサやり体験(トラ・ライオン）土日祝のみ",
     "emoji": "🎈",
@@ -421,8 +459,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -534,8 +572,8 @@ export const EVENTS = [
     "id": 35423,
     "title": "32_若草キャンプ",
     "emoji": "🏕️",
-    "category": "nature",
-    "label": "自然・アウトドア",
+    "category": "experience",
+    "label": "体験・工作",
     "area": "前橋市",
     "venue": "前橋市赤城少年自然の家",
     "startDate": "2027-03-28",
@@ -546,7 +584,7 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "春になって新しい草木や芽が生えてくる頃、のびのびと赤城少年自然の家で野外活動をしてキャンプを楽しもう！ 仲間たちと3泊4日の思い出作りができるよ♪",
+    "desc": "３泊４日の若草キャンプで素敵な春休みの思い出をつくりませんか？ 赤城山ではまだまだ雪景色ですが、草木が芽吹き春の訪れを感じる時期となります。 長期キャンプで仲間たちとの絆を深めましょう。 赤城山ハイキングや食事作り、クラフトなどさまざまなプ",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=32_%E8%8B%A5%E8%8D%89%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97",
     "free": false,
     "age": "小学生～中学生"
@@ -619,8 +657,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -707,7 +745,7 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "黒檜山の雪山登山です！！！ 冬の赤城山を楽しみながら一緒に学びましょう♪",
+    "desc": "雪の黒檜山～駒ヶ岳をアイゼンを装着し縦走します。 一面の雪景色を満喫することができ、非日常的な体験ができます。 初めての方でも大歓迎！経験方なガイドが雪山登山の基本をお教えします。 道具の使い方や雪山での歩き方など実践を通して楽しく学びまし",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=%E3%82%A2%E3%82%A6%E3%83%88%E3%83%89%E3%82%A2%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB%E3%80%80%E9%9B%AA%E5%B1%B1%E7%99%BB%E5%B1%B1%E3%81%AB%E5%AD%A6%E3%81%B6",
     "free": false,
     "age": "中学生～一般"
@@ -751,24 +789,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 44370,
-    "title": "【中央公民館】対象者拡大！「クリスマスファミリーシネマ〜親子で楽しむ映画時間〜」を開催します",
-    "emoji": "🎈",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "前橋市",
-    "venue": "会場：前橋シネマハウス",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "tags": [
-      "前橋市"
-    ],
-    "desc": "詳細は公式サイトをご確認ください。",
-    "url": "https://www.city.maebashi.gunma.jp/soshiki/kyoiku/chuokominkan/gyomu/1/46616.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 45580,
     "title": "かやぶき民家見学・昔あそび",
     "emoji": "🎈",
@@ -776,8 +796,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -805,26 +825,28 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "冬のツリーイング・雪遊びや、キャンプ飯などの雪中キャンプを手ぶらで気軽に楽しめます。 普段と違う季節でのアクティビティはまさに特別！ 樹上から結氷した大沼を眺めてみませんか？ 家族や仲間と自然豊かな赤城山で「特別な赤城時間」を満喫し、充実し",
+    "desc": "冬のツリーイング・雪遊びや、キャンプ飯などの雪中キャンプを手ぶらで気軽に楽しめます。 普段と違う季節でのアクティビティはまさに特別！ 樹上から見渡す、銀世界をぜひ体験してみてください！ ランチは冷えた体が温まる甘酒やなべ焼きうどんを作ります",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=AKAGI%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E5%80%B6%E6%A5%BD%E9%83%A8%EF%BD%9E2%2F11%E3%83%84%E3%83%AA%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0%EF%BC%86%E9%9B%AA%E4%B8%AD%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E9%A3%AF%E3%83%97%E3%83%A9%E3%83%B3%EF%BD%9E",
     "free": false,
     "age": "小学生～一般"
   },
   {
-    "id": 47705,
-    "title": "猫と幸せに暮らそう　「猫の飼い方教室」",
-    "emoji": "🎈",
+    "id": 48082,
+    "title": "ちょこっとプラネタリウム",
+    "emoji": "🌟",
     "category": "culture",
     "label": "文化・学習",
     "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-01",
+    "venue": "ぐんまこどもの国 児童会館",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
     "tags": [
-      "太田市"
+      "ぐんまこどもの国",
+      "太田市",
+      "児童会館"
     ],
-    "desc": "新着情報、イベント情報、観光情報、施設予約、行財政改革、医療情報、公共施設案内、防災情報、市議会情報、入札・契約情報、キッズサイトなど豊富な情報を掲載。",
-    "url": "https://www.city.ota.gunma.jp/page/1064260.html",
+    "desc": "1月9日(土)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/%e3%81%a1%e3%82%87%e3%81%93%e3%81%a3%e3%81%a8%e3%83%97%e3%83%a9%e3%83%8d%e3%82%bf%e3%83%aa%e3%82%a6%e3%83%a0/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -836,8 +858,8 @@ export const EVENTS = [
     "label": "体験・工作",
     "area": "太田市",
     "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
+    "startDate": "2026-12-21",
+    "endDate": "2026-12-21",
     "tags": [
       "太田市"
     ],
@@ -855,8 +877,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -868,22 +890,22 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 53648,
-    "title": "こども・子育て相談室(臨床発達心理士)",
+    "id": 53489,
+    "title": "こども・子育て相談室(理学療法士)",
     "emoji": "🎈",
     "category": "culture",
     "label": "文化・学習",
     "area": "太田市",
     "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2027-02-18",
-    "endDate": "2027-02-18",
+    "startDate": "2027-01-15",
+    "endDate": "2027-01-15",
     "tags": [
       "ぐんまこどもの国",
       "太田市",
       "児童会館"
     ],
-    "desc": "2月18日(木)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/sodan_rinsho/",
+    "desc": "1月15日(金)開催。詳細は公式サイトをご確認ください。",
+    "url": "https://kodomonokuni.or.jp/event/sodan_rigaku/",
     "free": null,
     "age": "詳細は公式サイトへ"
   },
@@ -903,7 +925,7 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "魅力たっぷりな冬の赤城山を赤城少年自然の家で満喫しよう♪ 楽しい雪遊びやキャンプ体験を実施予定！",
+    "desc": "赤城山の冬を思いきり楽しもう！ ソリ遊びや雪だるま作り、かまくら作りなど、雪山ならではの遊びが盛りだくさん！ みんなで協力しながら、冬の自然を満喫しよう！",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=27_%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97",
     "free": false,
     "age": "小学生"
@@ -968,42 +990,6 @@ export const EVENTS = [
     "age": "詳細は公式サイトへ"
   },
   {
-    "id": 58889,
-    "title": "【韮川】市民教室「やさしいピラティス教室」",
-    "emoji": "💧",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "tags": [
-      "太田市"
-    ],
-    "desc": "【韮川】市民教室「やさしいピラティス教室」",
-    "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065667.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
-    "id": 59955,
-    "title": "【韮川】市民教室「実用ボールペン字講座」",
-    "emoji": "💧",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "tags": [
-      "太田市"
-    ],
-    "desc": "【韮川】市民教室「実用ボールペン字講座」",
-    "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065674.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 60261,
     "title": "【こどもプラッツ】連絡アプリシステム（はなまる連絡帳）の不正アクセスに伴う注意喚起​",
     "emoji": "🎈",
@@ -1029,8 +1015,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1091,8 +1077,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1139,10 +1125,30 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "たくさんのものづくりをする2泊3日！ クラフトやご飯を作って楽しもう！",
+    "desc": "２泊３日のものづくり合宿！ お正月に向けてオリジナルだるまを作ったり、創作ゲームを作って遊ぼう！ ほかにも、あったか鍋を作ってみんなで食べたり、お菓子作りなど盛りだくさんの内容となっています。",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=26_%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%90%88%E5%AE%BF",
     "free": false,
     "age": "小学生～中学生"
+  },
+  {
+    "id": 66139,
+    "title": "第1回尾瀬かたしな御神火祭",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "片品村",
+    "venue": "越本中里広場",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-06",
+    "tags": [
+      "じゃらん",
+      "片品村",
+      "観光"
+    ],
+    "desc": "【越本中里広場】第1回尾瀬かたしな御神火祭",
+    "url": "https://www.jalan.net/event/evt_366475/",
+    "free": null,
+    "age": "詳細は公式サイトへ"
   },
   {
     "id": 66975,
@@ -1230,8 +1236,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1279,6 +1285,24 @@ export const EVENTS = [
     "desc": "アカネによる紅板締め（ねじり梅文様）ワークショップ",
     "url": "https://www.city.takasaki.gunma.jp/site/senryou/60650.html",
     "free": false,
+    "age": "詳細は公式サイトへ"
+  },
+  {
+    "id": 74132,
+    "title": "「群馬グリーンウイングス バレーボール教室」を開催します！",
+    "emoji": "🎈",
+    "category": "culture",
+    "label": "文化・学習",
+    "area": "太田市",
+    "venue": "太田市（詳細は公式サイト）",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-18",
+    "tags": [
+      "太田市"
+    ],
+    "desc": "詳細は公式サイトをご確認ください。",
+    "url": "https://www.city.ota.gunma.jp/site/home-town-ota/1067440.html",
+    "free": null,
     "age": "詳細は公式サイトへ"
   },
   {
@@ -1357,26 +1381,6 @@ export const EVENTS = [
     "age": "小学5年生～一般"
   },
   {
-    "id": 82842,
-    "title": "サンタさんの国のお星さま～フィンランド サーミの人々の伝承～",
-    "emoji": "🌟",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "ぐんまこどもの国 児童会館",
-    "startDate": "2026-12-19",
-    "endDate": "2026-12-19",
-    "tags": [
-      "ぐんまこどもの国",
-      "太田市",
-      "児童会館"
-    ],
-    "desc": "12月19日(土)開催。詳細は公式サイトをご確認ください。",
-    "url": "https://kodomonokuni.or.jp/event/santap/",
-    "free": null,
-    "age": "詳細は公式サイトへ"
-  },
-  {
     "id": 83391,
     "title": "昆虫観察館スタンプラリー",
     "emoji": "🦋",
@@ -1384,8 +1388,8 @@ export const EVENTS = [
     "label": "自然・アウトドア",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1405,8 +1409,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "桐生市",
     "venue": "ぐんま昆虫の森",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "昆虫の森",
       "桐生市",
@@ -1467,8 +1471,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1522,7 +1526,7 @@ export const EVENTS = [
   {
     "id": 89778,
     "title": "AKAGIアクティビティ倶楽部 赤城山スノーシューハイキングツアー（一日コース）",
-    "emoji": "🌿",
+    "emoji": "🦁",
     "category": "nature",
     "label": "自然・アウトドア",
     "area": "前橋市",
@@ -1535,28 +1539,10 @@ export const EVENTS = [
       "キャンプ",
       "自然体験"
     ],
-    "desc": "今しか体験できない赤城山。気分爽快！白銀の世界を見てみませんか？ 自然豊かなこの環境で赤城山の雪を体感しましょう！",
+    "desc": "赤城山の一面の銀世界を満喫しませんか？ スノーシューには特別なスキルやテクニックは必要ありません！ 装着するだけで雪の上をサクサク歩けます♪ 動物の足跡や野鳥など観察しながら大自然を探検しましょう。 絶景ポイントにて昼食タイムとなります。お",
     "url": "https://gunma-nsp.com/akagi/reservation/?event_name=AKAGI%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3%E3%83%93%E3%83%86%E3%82%A3%E5%80%B6%E6%A5%BD%E9%83%A8%E3%80%80%E8%B5%A4%E5%9F%8E%E5%B1%B1%E3%82%B9%E3%83%8E%E3%83%BC%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%8F%E3%82%A4%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%84%E3%82%A2%E3%83%BC%EF%BC%88%E4%B8%80%E6%97%A5%E3%82%B3%E3%83%BC%E3%82%B9%EF%BC%89",
     "free": false,
     "age": "小学4年生～一般"
-  },
-  {
-    "id": 90419,
-    "title": "【韮川】市民教室「フライパンで簡単パエリア」",
-    "emoji": "💧",
-    "category": "culture",
-    "label": "文化・学習",
-    "area": "太田市",
-    "venue": "太田市（詳細は公式サイト）",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-14",
-    "tags": [
-      "太田市"
-    ],
-    "desc": "【韮川】市民教室「フライパンで簡単パエリア」 学び・体験",
-    "url": "https://www.city.ota.gunma.jp/site/gyousei-center/1065193.html",
-    "free": null,
-    "age": "詳細は公式サイトへ"
   },
   {
     "id": 91389,
@@ -1587,8 +1573,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
@@ -1608,8 +1594,8 @@ export const EVENTS = [
     "label": "文化・学習",
     "area": "富岡市",
     "venue": "群馬サファリパーク",
-    "startDate": "2026-12-14",
-    "endDate": "2027-06-14",
+    "startDate": "2026-12-21",
+    "endDate": "2027-06-21",
     "tags": [
       "群馬サファリパーク",
       "富岡市",
